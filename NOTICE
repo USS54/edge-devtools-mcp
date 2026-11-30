@@ -1,0 +1,6 @@
+edge-devtools-mcp
+Copyright 2026 Amine MOUSSACEB
+
+This product depends on chrome-devtools-mcp
+(https://github.com/ChromeDevTools/chrome-devtools-mcp),
+Copyright Google LLC, licensed under the Apache License, Version 2.0.
