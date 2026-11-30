@@ -1,0 +1,22 @@
+{
+  "name": "uss54",
+  "description": "Plugins Claude Code publiés par USS54.",
+  "owner": {
+    "name": "USS54",
+    "url": "https://github.com/USS54"
+  },
+  "plugins": [
+    {
+      "name": "edge-devtools-mcp",
+      "source": "./",
+      "description": "Pilote Microsoft Edge avec les DevTools : navigation, clics, saisie, captures, console, réseau, performances.",
+      "category": "development",
+      "tags": [
+        "mcp",
+        "edge",
+        "devtools",
+        "browser"
+      ]
+    }
+  ]
+}

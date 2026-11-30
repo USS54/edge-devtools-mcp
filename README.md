@@ -15,11 +15,34 @@ Auteur : Amine MOUSSACEB.
 | Microsoft Edge | à jour | installé par défaut sur Windows |
 | Node.js | 20.19 ou plus récent | `node -v` |
 | Git | toute version récente | `git --version` |
-| Accès au dépôt | invitation au dépôt `USS54/edge-devtools-mcp` | ouvrir https://github.com/USS54/edge-devtools-mcp connecté à GitHub |
 
-Le dépôt est privé : Git doit pouvoir s'y connecter avec votre compte GitHub. Sous Windows, Git for Windows ouvre une fenêtre de connexion GitHub la première fois. Vous pouvez aussi lancer une fois `git ls-remote https://github.com/USS54/edge-devtools-mcp.git` pour enregistrer vos identifiants.
+Le dépôt est public : aucun accès particulier n'est nécessaire.
 
-## Installation dans Claude Code
+## Installation dans Claude Code comme plugin (le plus simple)
+
+Dans Claude Code, tapez :
+
+```
+/plugin install edge-devtools-mcp --marketplace USS54/edge-devtools-mcp
+```
+
+Sur une version de Claude Code antérieure à 2.1.275, faites-le en deux étapes :
+
+```
+/plugin marketplace add USS54/edge-devtools-mcp
+/plugin install edge-devtools-mcp@uss54
+```
+
+Depuis un terminal, l'équivalent est :
+
+```bash
+claude plugin marketplace add USS54/edge-devtools-mcp
+claude plugin install edge-devtools-mcp@uss54
+```
+
+Redémarrez Claude Code. Les outils apparaissent sous le nom `mcp__plugin_edge-devtools-mcp_edge-devtools__…`. Pour désinstaller : `claude plugin uninstall edge-devtools-mcp`.
+
+## Installation dans Claude Code par commande MCP
 
 Une seule commande, à lancer dans un terminal.
 
@@ -131,7 +154,6 @@ Une option `--executablePath` passée en argument l'emporte sur cette recherche.
 | Message ou symptôme | Solution |
 |---|---|
 | `Microsoft Edge introuvable` | Installez Edge, ou définissez `EDGE_PATH` avec le chemin complet de `msedge.exe` |
-| `Repository not found` ou demande de mot de passe | Vérifiez que vous avez accepté l'invitation au dépôt et que Git est connecté à votre compte GitHub |
 | `edge-devtools` reste `✗ Failed` sous Windows | Utilisez bien `cmd /c npx …` et non `npx …` seul |
 | Edge est déjà ouvert et le serveur ne démarre pas | Ajoutez `--isolated` pour utiliser un profil séparé |
 | Sous WSL, Edge introuvable | Edge est installé côté Windows : lancez Claude Code sous Windows, ou installez Edge dans la distribution Linux |

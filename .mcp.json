@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "edge-devtools": {
+      "command": "npx",
+      "args": ["-y", "github:USS54/edge-devtools-mcp", "--no-usage-statistics"]
+    }
+  }
+}

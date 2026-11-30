@@ -1,5 +1,5 @@
 {
-  "name": "edge-devtools-mcp",
+  "name": "@uss54/edge-devtools-mcp",
   "version": "0.1.0",
   "description": "Serveur MCP DevTools pour Microsoft Edge : trouve Edge sur le poste et lance chrome-devtools-mcp avec.",
   "author": "Amine MOUSSACEB",
@@ -28,5 +28,12 @@
     "type": "git",
     "url": "git+https://github.com/USS54/edge-devtools-mcp.git"
   },
-  "homepage": "https://github.com/USS54/edge-devtools-mcp#readme"
+  "homepage": "https://github.com/USS54/edge-devtools-mcp#readme",
+  "mcpName": "io.github.USS54/edge-devtools-mcp",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bugs": {
+    "url": "https://github.com/USS54/edge-devtools-mcp/issues"
+  }
 }
