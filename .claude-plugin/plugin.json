@@ -1,6 +1,6 @@
 {
   "name": "edge-devtools-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Serveur MCP DevTools pour Microsoft Edge, basé sur chrome-devtools-mcp.",
   "author": { "name": "Amine MOUSSACEB" },
   "homepage": "https://github.com/USS54/edge-devtools-mcp#readme",

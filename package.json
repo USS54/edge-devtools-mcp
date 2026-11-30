@@ -1,6 +1,6 @@
 {
   "name": "@uss54/edge-devtools-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Serveur MCP DevTools pour Microsoft Edge : trouve Edge sur le poste et lance chrome-devtools-mcp avec.",
   "author": "Amine MOUSSACEB",
   "license": "Apache-2.0",

@@ -6,7 +6,7 @@ Il trouve Edge sur votre poste, puis lance [`chrome-devtools-mcp`](https://githu
 
 Auteur : Amine MOUSSACEB.
 
-> **Attention au nom.** Un autre paquet, sans lien avec celui-ci, porte le nom `edge-devtools-mcp` sur npm. Installez toujours avec `github:USS54/edge-devtools-mcp`, jamais avec `npx edge-devtools-mcp` seul.
+> **Attention au nom.** Le paquet npm s'appelle `@uss54/edge-devtools-mcp`. Un autre paquet, sans lien avec celui-ci, porte le nom `edge-devtools-mcp` sans préfixe : ne l'utilisez pas.
 
 ## Prérequis
 
@@ -14,9 +14,8 @@ Auteur : Amine MOUSSACEB.
 |---|---|---|
 | Microsoft Edge | à jour | installé par défaut sur Windows |
 | Node.js | 20.19 ou plus récent | `node -v` |
-| Git | toute version récente | `git --version` |
 
-Le dépôt est public : aucun accès particulier n'est nécessaire.
+Aucun compte ni accès particulier n'est nécessaire : le paquet est public sur npm (https://www.npmjs.com/package/@uss54/edge-devtools-mcp).
 
 ## Installation dans Claude Code comme plugin (le plus simple)
 
@@ -49,13 +48,13 @@ Une seule commande, à lancer dans un terminal.
 **Windows (PowerShell ou invite de commandes) :**
 
 ```bash
-claude mcp add edge-devtools --scope user -- cmd /c npx -y github:USS54/edge-devtools-mcp
+claude mcp add edge-devtools --scope user -- cmd /c npx -y @uss54/edge-devtools-mcp
 ```
 
 **macOS et Linux :**
 
 ```bash
-claude mcp add edge-devtools --scope user -- npx -y github:USS54/edge-devtools-mcp
+claude mcp add edge-devtools --scope user -- npx -y @uss54/edge-devtools-mcp
 ```
 
 `--scope user` rend le serveur disponible dans tous vos projets. Le premier lancement télécharge le paquet, ce qui prend quelques secondes.
@@ -78,13 +77,13 @@ Ajoutez un fichier `.mcp.json` à la racine du projet :
     "edge-devtools": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "github:USS54/edge-devtools-mcp"]
+      "args": ["-y", "@uss54/edge-devtools-mcp"]
     }
   }
 }
 ```
 
-Sous Windows, remplacez par `"command": "cmd"` et `"args": ["/c", "npx", "-y", "github:USS54/edge-devtools-mcp"]`. Claude Code demande à chacun d'approuver ce serveur au premier lancement.
+Sous Windows, remplacez par `"command": "cmd"` et `"args": ["/c", "npx", "-y", "@uss54/edge-devtools-mcp"]`. Claude Code demande à chacun d'approuver ce serveur au premier lancement.
 
 ## Installation dans d'autres outils
 
@@ -95,7 +94,7 @@ Sous Windows, remplacez par `"command": "cmd"` et `"args": ["/c", "npx", "-y", "
   "mcpServers": {
     "edge-devtools": {
       "command": "npx",
-      "args": ["-y", "github:USS54/edge-devtools-mcp"]
+      "args": ["-y", "@uss54/edge-devtools-mcp"]
     }
   }
 }
@@ -109,7 +108,7 @@ Sous Windows, remplacez par `"command": "cmd"` et `"args": ["/c", "npx", "-y", "
     "edge-devtools": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "github:USS54/edge-devtools-mcp"]
+      "args": ["-y", "@uss54/edge-devtools-mcp"]
     }
   }
 }
@@ -121,7 +120,7 @@ Redémarrez l'outil après la modification.
 
 ## Options utiles
 
-Ajoutez-les à la fin de la commande, après `github:USS54/edge-devtools-mcp`.
+Ajoutez-les à la fin de la commande, après `@uss54/edge-devtools-mcp`.
 
 | Option | Effet |
 |---|---|
@@ -134,7 +133,7 @@ Ajoutez-les à la fin de la commande, après `github:USS54/edge-devtools-mcp`.
 Exemple :
 
 ```bash
-claude mcp add edge-devtools --scope user -- cmd /c npx -y github:USS54/edge-devtools-mcp --isolated --no-usage-statistics
+claude mcp add edge-devtools --scope user -- cmd /c npx -y @uss54/edge-devtools-mcp --isolated --no-usage-statistics
 ```
 
 Liste complète : `npx chrome-devtools-mcp@1.11.0 --help`.
@@ -160,7 +159,7 @@ Une option `--executablePath` passée en argument l'emporte sur cette recherche.
 
 ## Mise à jour et désinstallation
 
-- Mise à jour : `npx` reprend la dernière version du dépôt. Pour forcer, videz son cache : `npm cache clean --force`.
+- Mise à jour : `npx` utilise la dernière version publiée sur npm. Si une ancienne version reste en cache, videz-le : `npm cache clean --force`.
 - Désinstallation : `claude mcp remove edge-devtools -s user`.
 
 ## Sécurité
